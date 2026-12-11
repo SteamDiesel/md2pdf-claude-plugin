@@ -37,7 +37,7 @@ Limits: 200,000 characters per document, and 10 PDFs a minute per IP address.
    ```
 
    For a style without editing the file, send JSON instead: `-H "Content-Type: application/json" -d '{"markdown": "...", "style": "modern", "letterhead": "Acme Pty Ltd"}'`. Name the output after the title. A 429 response means the rate limit: wait and retry.
-3. Otherwise call `render_pdf` (`markdown`, optional `style` and `letterhead`). The PDF comes back inside the result as an embedded `application/pdf` resource; md2pdf stores nothing and there is no download link.
+3. Otherwise call `render_pdf` (`markdown`, optional `style` and `letterhead`). The PDF comes back inside the result as an embedded `application/pdf` resource; md2pdf does not store the document or the PDF (it keeps only a rate-limit counter keyed by a hash of the IP address), and there is no download link.
 4. Tell the user where the file is. The web editor at https://md2pdf.free shows a live preview if they want to tweak it themselves.
 
 ## When the document needs signing
