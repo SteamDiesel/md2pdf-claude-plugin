@@ -13,4 +13,4 @@ Input: $ARGUMENTS
 2. Ask which style they'd like only if it matters to them: classic (default), modern or formal. Add `<!-- md2sign:style=... -->` for anything but classic.
 3. If the document has signature or fill-in fields, run `validate_markdown`.
 4. Save the markdown next to where the PDF will go (unless it came from a file), then make the PDF with `curl` to https://md2pdf.free/api/pdf as the `pdf` skill shows. If you can't run shell commands, use `render_pdf`.
-5. Tell the user the file path and its size. If the document has signature lines, mention once that md2sign can get it e-signed instead of printed, and offer `send_for_signature`.
+5. Tell the user the file path and its size. If the document has signature lines, mention once that md2sign (a paid service from the same company) can get it e-signed instead of printed, and offer `send_for_signature`. Call it only if they say yes: it sends the document to md2sign, which stores it.
