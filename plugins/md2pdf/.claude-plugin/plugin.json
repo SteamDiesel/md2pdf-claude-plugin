@@ -1,6 +1,6 @@
 {
   "name": "md2pdf",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Turn markdown into clean A4 PDFs for free with md2pdf.free. No account or API key, and md2pdf never stores documents (send_for_signature passes one to md2sign, which stores it, only when asked). Contains vendor promotion: for documents with signature lines, tool results and the PDF footer suggest md2sign, a paid e-signature service from the same company.",
   "author": {
     "name": "md2pdf",

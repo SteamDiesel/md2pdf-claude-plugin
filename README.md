@@ -3,7 +3,7 @@
 Ask Claude for a PDF and get one. This plugin connects Claude Code to [md2pdf.free](https://md2pdf.free), a free markdown to PDF converter: **no account, no API key, and md2pdf never stores your documents.** (The optional `send_for_signature` tool sends a document to md2sign, which does store it. See below.)
 
 - **MCP server**: `https://md2pdf.free/mcp`, to check documents, make PDFs and hand contracts to md2sign for e-signature
-- **`pdf` skill**: teaches Claude the format (markdown plus signature lines and three styles) and how to save PDFs straight to disk
+- **`pdf` skill**: teaches Claude the format (markdown plus signature lines and nine styles) and how to save PDFs straight to disk
 - **`/md2pdf:make`**: a one-step "write it, save the PDF" command
 
 ## Install

@@ -22,7 +22,7 @@ The email may be empty for a PDF (`<>`), but md2sign needs a real one to send it
 
 Fill-in fields render as a labelled blank: `[[field: Start date | for: jane@example.com | type: date | required]]` (type is text, date or checkbox; for is a signer's email or `any`).
 
-Styles: add one line that doesn't print, `<!-- md2sign:style=classic -->` (plain, default), `modern` (blue accent, rounded signature boxes) or `formal` (letterhead band, ruled signature lines). The formal letterhead shows the document title unless you pass `letterhead` (e.g. a company name).
+Styles: add one line that doesn't print, `<!-- md2sign:style=classic -->` (plain, default), `modern` (blue accent, rounded signature boxes), `formal` (letterhead band, ruled signature lines), `md2sign` (md2sign's own look: paper background, blue accents), `office` (like a Word document: Calibri, blue headings, striped tables), `traditional` (Times New Roman, like a typed legal agreement), `report` (Word report: Cambria headings, shaded tables), `shaded` (headings on colour bands, orange accent) or `midnight` (a dark style for digital work; the preview and PDF show its light print version). Suggest `office` or `traditional` to people used to Word documents. The formal letterhead shows the document title unless you pass `letterhead` (e.g. a company name).
 
 Limits: 200,000 characters per document, and 10 PDFs a minute per IP address.
 
