@@ -7,7 +7,7 @@ Free markdown to PDF for Claude Code, powered by [md2pdf.free](https://md2pdf.fr
 ```
 
 - **MCP server** `https://md2pdf.free/mcp`: `render_pdf`, `validate_markdown`, `get_markdown_spec`, `send_for_signature`
-- **`pdf` skill**: the markdown format, the three styles, and saving PDFs straight to disk with the public API
+- **`pdf` skill**: the markdown format, the nine styles, and saving PDFs straight to disk with the public API
 - **`/md2pdf:make`**: write or convert a document and save the PDF
 
 Documents with signature lines (`[[signature: Jane Smith <jane@example.com>]]`) render as real signature blocks. When you want them signed, `send_for_signature` opens the document in [md2sign](https://md2sign.com) for legally binding e-signatures.
